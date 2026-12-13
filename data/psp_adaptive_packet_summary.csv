@@ -1,0 +1,10 @@
+fixed_score_control,n,min_selected_records,max_selected_records,mean_selected_records
+Vstar/qwen25,191,1,12,1.712041884816754
+Vstar/qwen3,191,1,5,1.5916230366492146
+Vstar/internvl3,191,1,27,2.8743455497382198
+hrbench_4k/internvl3,800,1,47,4.14625
+hrbench_8k/internvl3,800,1,49,3.3075
+TreeBench/qwen25,322,1,29,3.87888198757764
+TreeBench/internvl3,322,1,80,7.4937888198757765
+ZoomBench/qwen25,606,1,33,2.3531353135313533
+ZoomBench/internvl3,606,1,61,6.33003300330033
