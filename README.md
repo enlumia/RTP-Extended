@@ -40,4 +40,10 @@ The [official implementation](https://github.com/enlumia/RTP) contains the infer
 
 ## Copyright and permissions
 
-The copyright and license terms of the AAAI proceedings apply to the conference paper. For questions about material exclusive to this extended version, please contact [Enzhao Li](mailto:ezli@stu.xjtu.edu.cn).
+This repository contains the authors’ extended manuscript of the paper accepted at AAAI-27, including technical appendices and additional experimental results.
+
+**Conference paper**
+
+Copyright © 2027, Association for the Advancement of Artificial Intelligence ([www.aaai.org](https://aaai.org/)). All rights reserved.
+
+For questions about material exclusive to this extended version, please contact [Enzhao Li](mailto:ezli@stu.xjtu.edu.cn).
